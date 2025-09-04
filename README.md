@@ -33,7 +33,7 @@ Maily es un sistema inteligente que combina RAG (Retrieval Augmented Generation)
 
 ```bash
 # 1. Clonar repositorio
-git clone <repo-url>
+git clone https://github.com/valeriaeskenazi/Maily.git
 cd MAILY
 
 # 2. Crear entorno virtual
