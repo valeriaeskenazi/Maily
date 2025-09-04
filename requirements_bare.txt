@@ -1,0 +1,7 @@
+# Solo las dependencias que NO requieren PyArrow
+streamlit
+openai
+python-dotenv
+loguru
+requests
+pydantic

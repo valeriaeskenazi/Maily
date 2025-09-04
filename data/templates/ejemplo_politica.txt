@@ -1,0 +1,27 @@
+# Documento de ejemplo para Maily
+
+Este es un documento de prueba para demostrar las capacidades de procesamiento de Maily.
+
+## Política de Calidad
+
+### Propósito
+Establecer los lineamientos generales para asegurar la calidad en todos los procesos organizacionales.
+
+### Alcance
+Esta política aplica a todas las áreas y procesos de la organización.
+
+### Política
+- Todos los procesos deben cumplir con los estándares de calidad establecidos
+- Se debe mantener mejora continua en todos los procesos
+- Los empleados deben recibir capacitación en temas de calidad
+
+### Responsabilidades
+- Gerencia: Aprobar y respaldar la política de calidad
+- Jefes de área: Implementar la política en sus respectivas áreas
+- Empleados: Cumplir con los procedimientos de calidad establecidos
+
+## Control de Versiones
+
+| Versión | Fecha | Descripción | Autor |
+|---------|--------|-------------|--------|
+| 1.0 | 2024-01-15 | Versión inicial | Equipo de Calidad |

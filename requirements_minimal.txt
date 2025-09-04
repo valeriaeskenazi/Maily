@@ -1,0 +1,15 @@
+# ⚡ MVP ULTRA-LIGERO - Sin dependencias problemáticas
+streamlit==1.29.0
+openai==1.6.1
+langchain==0.1.0
+langchain-openai==0.0.2
+python-dotenv==1.0.0
+loguru==0.7.2
+python-docx==0.8.11
+requests==2.31.0
+pydantic==2.5.2
+tiktoken==0.5.2
+
+# Procesamiento básico sin PyArrow
+# pandas==2.1.4  # Comentado por ahora
+# chromadb==0.4.18  # Comentado - causa el problema
