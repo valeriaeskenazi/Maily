@@ -163,12 +163,6 @@ LOG_LEVEL=INFO
 
 Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) para detalles.
 
-## 📞 Soporte
-
-- 📧 Email: soporte@maily.ai
-- 📚 Documentación: [docs/](docs/)
-- 🐛 Issues: GitHub Issues
-
 ---
 
 **Maily** - *Transformando la gestión regulatoria con Inteligencia Artificial* 🚀
